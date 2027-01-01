@@ -1,0 +1,8 @@
+{
+  "sites": ["indeed", "linkedin", "glassdoor", "bayt"],
+  "rss_feeds": [],
+  "default_country": "United Arab Emirates",
+  "default_location": "Dubai, UAE",
+  "default_hours": 72,
+  "default_limit": 20
+}
