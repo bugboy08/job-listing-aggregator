@@ -20,5 +20,33 @@ A cross-platform (**Kali Linux** & **Windows**) command-line tool that collects 
 git clone [https://github.com/](https://github.com/)<your-username>/job-listing-aggregator.git
 cd job-listing-aggregator
 python3 -m venv .venv
-source .venv/bin/activate
+source .venv/bin/acti
+
+PowerShell
+git clone [https://github.com/](https://github.com/)<your-username>/job-listing-aggregator.git
+cd job-listing-aggregator
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+
+Interactive Mode
+Kali Linux:
+PYTHONPATH=src python3 -m job_aggregator.cli
+
+Windows (PowerShell)
+$env:PYTHONPATH="src"; python -m job_aggregator.cli
+
+
+Direct CLI Mode
+PYTHONPATH=src python3 -m job_aggregator.cli \
+  --position "Cybersecurity Analyst" \
+  --place "Dubai, UAE" \
+  --salary "AED" \
+  --days 7 \
+  --platforms "linkedin,indeed,naukri,company"
+
+  Windows (PowerShell)
+  $env:PYTHONPATH="src"; python -m job_aggregator.cli --position "Cybersecurity Analyst" --place "Dubai, UAE" --salary "AED" --days 7 --platforms "linkedin,indeed,naukri,company"
+
+  
+pip install -r requirements.txtvate
 pip install -r requirements.txt
